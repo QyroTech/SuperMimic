@@ -124,6 +124,8 @@ iterations = 250000
 
 ## 选择动作播放
 
+动作示例：[Q1 舞蹈参考轨迹 `dance1_subject1.npz`](datasets/train_50hz/motion_lafan/complex_motion/dance1_subject1.npz) 包含手撑地、双腿依次翻过的侧手翻片段。
+
 ```bash
 uv run --no-sync supermimic play   --checkpoint logs/q1_fresh/checkpoint_5000.pt   --motion datasets/motion_lafan/complex_motion/run1_subject5.npz   --viewer on
 ```
